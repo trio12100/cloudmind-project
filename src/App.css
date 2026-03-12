@@ -1,0 +1,129 @@
+:root {
+  --bg-top: #f4f7fb;
+  --bg-bottom: #e6edf8;
+  --panel: #ffffff;
+  --text: #12223a;
+  --muted: #4a5c77;
+  --line: #d6deeb;
+  --brand: #1f6feb;
+  --brand-strong: #1b57b9;
+
+  font-family: 'Poppins', 'Segoe UI', Tahoma, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: linear-gradient(165deg, var(--bg-top), var(--bg-bottom));
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.hub {
+  width: min(1080px, 92vw);
+  margin: 0 auto;
+  padding: 3rem 0 4rem;
+}
+
+.hub-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.tag {
+  display: inline-block;
+  margin: 0;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  background: #ffffffcc;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+h1 {
+  margin: 0.9rem 0 0.35rem;
+  font-size: clamp(1.9rem, 3.8vw, 2.8rem);
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  box-shadow: 0 10px 24px rgba(17, 32, 56, 0.08);
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  flex-grow: 1;
+}
+
+.card a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  padding: 0.7rem 1rem;
+  background: var(--brand);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.card a:hover {
+  background: var(--brand-strong);
+  transform: translateY(-1px);
+}
+
+.card a:focus-visible {
+  outline: 3px solid #9ec5ff;
+  outline-offset: 2px;
+}
+
+@media (max-width: 920px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hub {
+    padding-top: 2rem;
+  }
+}
